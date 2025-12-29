@@ -1,0 +1,496 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Política de Privacidade | ANFIP Nacional</title>
+
+    <style>
+        :root {
+            --text: #171717;
+            --muted: #4b5563;
+            --border: #e5e7eb;
+            --bg: #ffffff;
+            --bg-soft: #f9fafb;
+            --focus: #111827;
+            --link: #0b57d0;
+        }
+
+        body {
+            margin: 0;
+            font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, "Noto Sans", "Helvetica Neue", sans-serif;
+            color: var(--text);
+            background: var(--bg);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 960px;
+            padding: 24px;
+            margin: 0 auto;
+        }
+
+        header {
+            padding: 16px 0 8px;
+            border-bottom: 1px solid var(--border);
+            margin-bottom: 18px;
+        }
+
+        h1 {
+            font-size: 1.8rem;
+            margin: 0 0 6px;
+            letter-spacing: -0.02em;
+        }
+
+        .subtitle {
+            margin: 0;
+            color: var(--muted);
+        }
+
+        .callout {
+            background: var(--bg-soft);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 14px 16px;
+            margin: 16px 0 22px;
+        }
+
+        .callout a {
+            color: var(--link);
+            text-decoration: none;
+        }
+
+        .callout a:hover {
+            text-decoration: underline;
+        }
+
+        /* Tabs */
+        .tabs {
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            overflow: hidden;
+            background: #fff;
+        }
+
+        .tablist {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0;
+            border-bottom: 1px solid var(--border);
+            background: var(--bg-soft);
+        }
+
+        .tablist button {
+            appearance: none;
+            border: 0;
+            background: transparent;
+            padding: 12px 14px;
+            cursor: pointer;
+            font-weight: 600;
+            color: var(--muted);
+            border-right: 1px solid var(--border);
+        }
+
+        .tablist button:last-child {
+            border-right: 0;
+        }
+
+        .tablist button[aria-selected="true"] {
+            background: #fff;
+            color: var(--focus);
+        }
+
+        .tabpanel {
+            padding: 18px 18px 10px;
+            display: none;
+        }
+
+        .tabpanel.active {
+            display: block;
+        }
+
+        h2 {
+            font-size: 1.2rem;
+            margin-top: 0;
+        }
+
+        h3 {
+            font-size: 1.05rem;
+            margin-bottom: 8px;
+        }
+
+        ul {
+            padding-left: 18px;
+        }
+
+        a {
+            color: var(--link);
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            margin-top: 26px;
+            padding-top: 14px;
+            border-top: 1px solid var(--border);
+            color: var(--muted);
+            font-size: 0.95rem;
+        }
+
+        .meta {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin-top: 10px;
+            color: var(--muted);
+            font-size: 0.95rem;
+        }
+
+        .meta span {
+            background: var(--bg-soft);
+            border: 1px solid var(--border);
+            padding: 6px 10px;
+            border-radius: 999px;
+        }
+    </style>
+</head>
+
+<body>
+    <main class="container">
+        <header>
+            <h1>Política de Privacidade e Proteção de Dados</h1>
+            <p class="subtitle">
+                ANFIP – Associação Nacional dos Auditores Fiscais da Receita Federal do Brasil
+            </p>
+
+            <div class="callout" role="note" aria-label="Acesso completo à política">
+                Para acessar a versão completa e atualizada desta política, visite:
+                <strong><a href="https://www.anfip.org.br/lgpd-anfip/"
+                        rel="noopener">https://www.anfip.org.br/lgpd-anfip/</a></strong>
+            </div>
+
+            <div class="meta" aria-label="Informações rápidas">
+                <span>Conformidade: LGPD (Lei nº 13.709/2018)</span>
+                <span>Contato: <a href="mailto:lgpd@anfip.org.br">lgpd@anfip.org.br</a></span>
+            </div>
+        </header>
+
+        <section class="tabs" aria-label="Conteúdo da política em abas">
+            <div class="tablist" role="tablist" aria-label="Seções">
+                <button id="tab-1" role="tab" aria-selected="true" aria-controls="panel-1" tabindex="0">
+                    LGPD e Compromisso
+                </button>
+                <button id="tab-2" role="tab" aria-selected="false" aria-controls="panel-2" tabindex="-1">
+                    Política de Privacidade
+                </button>
+                <button id="tab-3" role="tab" aria-selected="false" aria-controls="panel-3" tabindex="-1">
+                    Política de Cookies
+                </button>
+                <button id="tab-4" role="tab" aria-selected="false" aria-controls="panel-4" tabindex="-1">
+                    Outras informações
+                </button>
+            </div>
+
+            <!-- Panel 1 -->
+            <article id="panel-1" class="tabpanel active" role="tabpanel" aria-labelledby="tab-1" tabindex="0">
+                <h2>LGPD e compromisso institucional</h2>
+
+                <p>
+                    A <strong>ANFIP – Associação Nacional dos Auditores Fiscais da Receita Federal do Brasil</strong>
+                    reafirma
+                    seu compromisso com a ética, a transparência e o respeito à privacidade de seus associados,
+                    colaboradores
+                    e parceiros. Em consonância com a Lei Geral de Proteção de Dados Pessoais
+                    (<strong>LGPD – Lei nº 13.709/2018</strong>), a entidade vem adotando medidas contínuas para
+                    garantir a
+                    segurança e o tratamento adequado das informações pessoais sob sua responsabilidade.
+                </p>
+
+                <p>
+                    A LGPD estabelece regras claras sobre a coleta, uso, armazenamento e compartilhamento de dados
+                    pessoais por
+                    organizações públicas e privadas, com o objetivo de proteger os direitos fundamentais de liberdade,
+                    privacidade e o livre desenvolvimento da personalidade. Entre seus principais pilares estão:
+                </p>
+
+                <ul>
+                    <li>Transparência no tratamento de dados</li>
+                    <li>Consentimento informado do titular</li>
+                    <li>Finalidade legítima e específica para o uso dos dados</li>
+                    <li>Direito de acesso, correção e eliminação dos dados pelo titular</li>
+                    <li>Responsabilização e prestação de contas por parte do controlador</li>
+                    <li>Segurança da informação e prevenção de incidentes</li>
+                </ul>
+
+                <p>
+                    A ANFIP Nacional está plenamente alinhada aos princípios da LGPD e atua com rigor para garantir que
+                    todos os
+                    dados pessoais tratados em suas operações estejam protegidos por políticas, controles técnicos e
+                    procedimentos administrativos consistentes com a legislação vigente.
+                </p>
+
+                <p>
+                    Este canal foi criado para que você conheça de forma clara e acessível como seus dados são tratados
+                    e como
+                    você pode exercer seus direitos enquanto titular. A conformidade com a LGPD é mais que uma obrigação
+                    legal —
+                    é uma demonstração do nosso compromisso com a integridade institucional e a confiança de todos que
+                    se
+                    relacionam com a entidade.
+                </p>
+            </article>
+
+            <!-- Panel 2 -->
+            <article id="panel-2" class="tabpanel" role="tabpanel" aria-labelledby="tab-2" tabindex="0">
+                <h2>Política de Privacidade</h2>
+
+                <p>
+                    A Associação Nacional dos Auditores Fiscais da Receita Federal do Brasil (ANFIP) valoriza a
+                    privacidade de
+                    seus membros, colaboradores e visitantes. Esta Política de Privacidade descreve como coletamos,
+                    usamos,
+                    armazenamos e protegemos as informações pessoais que você nos fornece ao utilizar nosso site e
+                    serviços.
+                    Nosso compromisso é assegurar que suas informações sejam tratadas de forma segura e em conformidade
+                    com a
+                    legislação vigente.
+                </p>
+
+                <h3>1. Coleta de Informações</h3>
+                <p>
+                    Coletamos informações pessoais que você nos fornece voluntariamente quando interage com nossos
+                    serviços,
+                    seja através do cadastro em nosso site, participação em eventos, envio de e-mails, campanhas ou
+                    outros
+                    canais de comunicação. As informações que podemos coletar incluem, mas não se limitam a:
+                </p>
+
+                <ul>
+                    <li>Nome completo</li>
+                    <li>CPF</li>
+                    <li>Endereço de e-mail</li>
+                    <li>Número de telefone</li>
+                    <li>Informações funcionais</li>
+                    <li>Dados de navegação (cookies e informações de uso do site)</li>
+                </ul>
+
+                <h3>2. Uso das Informações</h3>
+                <p>As informações coletadas são utilizadas para os seguintes fins:</p>
+                <ul>
+                    <li>Processar e gerenciar seu cadastro como associado da entidade.</li>
+                    <li>
+                        Comunicar-se como associado, incluindo o envio de informações sobre eventos, boletins, campanhas
+                        e outras
+                        atividades relevantes.
+                    </li>
+                    <li>Melhorar a experiência do usuário em nosso site, personalizando o conteúdo e os serviços
+                        oferecidos.</li>
+                    <li>Cumprir obrigações legais e regulatórias.</li>
+                    <li>Realizar análises estatísticas e pesquisas para melhorar nossos serviços e atividades.</li>
+                </ul>
+
+                <h3>3. Compartilhamento de Informações</h3>
+                <p>A ANFIP não compartilha suas informações pessoais com terceiros, exceto nos seguintes casos:</p>
+                <ul>
+                    <li>Quando necessário para cumprir uma obrigação legal ou regulatória, conforme previsto em
+                        estatuto.</li>
+                    <li>
+                        Com prestadores de serviços contratados pela ANFIP, desde que esses prestadores se comprometam a
+                        tratar
+                        suas informações com o mesmo nível de proteção estabelecido nesta política.
+                    </li>
+                    <li>Com seu consentimento expresso para compartilhamento em situações específicas.</li>
+                </ul>
+
+                <h3>4. Segurança das Informações</h3>
+                <p>
+                    A ANFIP adota medidas de segurança técnicas e organizacionais adequadas para proteger as informações
+                    pessoais que coleta contra acesso não autorizado, perda, destruição ou alteração. Essas medidas
+                    incluem:
+                </p>
+                <ul>
+                    <li>Criptografia de dados sensíveis.</li>
+                    <li>Controle de acesso aos sistemas de informação.</li>
+                    <li>Treinamento de nossos colaboradores com boas práticas de segurança da informação.</li>
+                </ul>
+
+                <h3>5. Retenção de Dados</h3>
+                <p>
+                    As informações pessoais serão mantidas pelo período necessário para cumprir os propósitos para os
+                    quais
+                    foram coletadas ou conforme exigido por lei. Após esse período, as informações serão excluídas de
+                    nossos
+                    sistemas ou anonimizadas, salvo se for necessário manter os dados para cumprir obrigações legais.
+                </p>
+
+                <h3>6. Seus Direitos</h3>
+                <p>
+                    Você tem o direito de acessar, corrigir, atualizar e excluir suas informações pessoais. Também pode
+                    solicitar a limitação do tratamento de seus dados ou se opor ao seu uso. Para exercer seus direitos,
+                    entre
+                    em contato conosco através dos canais disponibilizados em nosso site.
+                </p>
+
+                <h3>7. Alterações na Política de Privacidade</h3>
+                <p>
+                    Podemos atualizar esta Política de Privacidade periodicamente para refletir mudanças em nossas
+                    práticas ou
+                    em conformidade com novas regulamentações. Recomendamos que você revise esta política regularmente
+                    para se
+                    manter informado sobre como protegemos suas informações.
+                </p>
+
+                <p>
+                    Em caso de dúvidas relacionadas a esta Política de Privacidade ou ao tratamento de suas informações
+                    pessoais, entre em contato conosco pelo e-mail <a
+                        href="mailto:lgpd@anfip.org.br">lgpd@anfip.org.br</a>.
+                </p>
+            </article>
+
+            <!-- Panel 3 -->
+            <article id="panel-3" class="tabpanel" role="tabpanel" aria-labelledby="tab-3" tabindex="0">
+                <h2>Política de Cookies</h2>
+
+                <p>
+                    Na Associação Nacional dos Auditores Fiscais da Receita Federal do Brasil (ANFIP), respeitamos a
+                    privacidade
+                    dos nossos usuários e estamos comprometidos em garantir a transparência no uso de tecnologias de
+                    coleta de
+                    informações. Esta Política de Cookies explica o que são cookies, como os utilizamos em nosso site, e
+                    quais
+                    são suas opções em relação ao seu uso.
+                </p>
+
+                <h3>O que são Cookies?</h3>
+                <p>
+                    Cookies são pequenos arquivos de texto que são armazenados no seu dispositivo (computador, tablet,
+                    smartphone) quando você visita um site. Eles podem ser “persistentes”, permanecendo em seu
+                    dispositivo por
+                    um período determinado, ou “de sessão”, sendo apagados assim que você fecha o navegador.
+                </p>
+
+                <h3>Como utilizamos Cookies?</h3>
+                <p>Utilizamos cookies para melhorar a sua experiência no nosso site. Nossos cookies possuem as seguintes
+                    finalidades:</p>
+
+                <ul>
+                    <li>
+                        <strong>Cookies Essenciais:</strong> necessários para que o site funcione corretamente e para
+                        uso de recursos
+                        essenciais (ex.: áreas seguras).
+                    </li>
+                    <li>
+                        <strong>Cookies de Desempenho:</strong> coletam informações agregadas/anônimas sobre uso do
+                        site, ajudando a
+                        melhorar funcionamento e performance.
+                    </li>
+                    <li>
+                        <strong>Cookies de Funcionalidade:</strong> permitem lembrar preferências (ex.: idioma/região) e
+                        oferecer recursos
+                        mais personalizados.
+                    </li>
+                    <li>
+                        <strong>Cookies de Publicidade:</strong> podem coletar dados de navegação (incluindo IP) para
+                        fornecer anúncios mais
+                        relevantes e, eventualmente, compartilhar informações com terceiros para esse propósito.
+                    </li>
+                </ul>
+
+                <h3>Gerenciamento de Cookies</h3>
+                <p>
+                    A maioria dos navegadores permite que você gerencie as preferências de cookies. Você pode configurar
+                    seu
+                    navegador para recusar cookies ou excluí-los após uma visita ao site. Ao desabilitar ou excluir
+                    cookies,
+                    algumas funcionalidades do nosso site podem não funcionar corretamente, e sua experiência de
+                    navegação pode
+                    ser prejudicada.
+                </p>
+
+                <h3>Alterações na Política de Cookies</h3>
+                <p>
+                    Podemos atualizar esta Política de Cookies de tempos em tempos para refletir mudanças em nossas
+                    práticas ou
+                    em conformidade com novas legislações. Recomendamos que você reveja esta política periodicamente.
+                </p>
+
+                <p>
+                    Se você tiver dúvidas sobre nossa Política de Cookies, entre em contato através dos canais
+                    disponíveis em nosso
+                    <a href="https://www.anfip.org.br/" rel="noopener">site</a> ou pelo e-mail
+                    <a href="mailto:lgpd@anfip.org.br">lgpd@anfip.org.br</a>.
+                </p>
+            </article>
+
+            <!-- Panel 4 -->
+            <article id="panel-4" class="tabpanel" role="tabpanel" aria-labelledby="tab-4" tabindex="0">
+                <h2>Outras informações</h2>
+
+                <p>
+                    Para esclarecimentos adicionais sobre o tratamento de dados pessoais, solicitação de direitos
+                    previstos na
+                    LGPD ou qualquer dúvida relacionada à privacidade, entre em contato com o Encarregado de Proteção de
+                    Dados
+                    (DPO) da ANFIP:
+                </p>
+
+                <ul>
+                    <li><strong>E-mail:</strong> <a href="mailto:lgpd@anfip.org.br">lgpd@anfip.org.br</a></li>
+                    <li><strong>Telefone:</strong> (61) 3251-8100</li>
+                    <li><strong>Atendimento:</strong> Segunda a sexta, das 9h às 18h</li>
+                </ul>
+
+                <p>
+                    Para conhecer mais sobre os princípios e normas que regem a atuação da nossa entidade, acesse o
+                    <a href="https://www.anfip.org.br/wp-content/uploads/2025/06/Estatuto-2025.pdf" rel="noopener">
+                        Estatuto 2025 da ANFIP
+                    </a>.
+                </p>
+            </article>
+        </section>
+
+        <footer>
+            <p>
+                Esta página é informativa. Em caso de divergência entre esta versão e a versão oficial publicada,
+                prevalece a
+                versão disponível em <a href="https://www.anfip.org.br/lgpd-anfip/"
+                    rel="noopener">https://www.anfip.org.br/lgpd-anfip/</a>.
+            </p>
+        </footer>
+    </main>
+
+    <script>
+        (function() {
+            const tabs = Array.from(document.querySelectorAll('[role="tab"]'));
+            const panels = Array.from(document.querySelectorAll('[role="tabpanel"]'));
+
+            function activate(tab) {
+                tabs.forEach(t => {
+                    const selected = (t === tab);
+                    t.setAttribute('aria-selected', selected ? 'true' : 'false');
+                    t.tabIndex = selected ? 0 : -1;
+                });
+
+                panels.forEach(p => p.classList.remove('active'));
+                const panelId = tab.getAttribute('aria-controls');
+                const panel = document.getElementById(panelId);
+                if (panel) panel.classList.add('active');
+                tab.focus();
+            }
+
+            tabs.forEach(tab => {
+                tab.addEventListener('click', () => activate(tab));
+                tab.addEventListener('keydown', (e) => {
+                    const i = tabs.indexOf(tab);
+                    if (e.key === 'ArrowRight') activate(tabs[(i + 1) % tabs.length]);
+                    if (e.key === 'ArrowLeft') activate(tabs[(i - 1 + tabs.length) % tabs.length]);
+                });
+            });
+        })();
+    </script>
+</body>
+
+</html>
